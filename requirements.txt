@@ -1,0 +1,10 @@
+streamlit==1.47.0
+pandas==2.3.1
+sqlalchemy==2.0.41
+python-dotenv==1.1.1
+apscheduler==3.11.0
+openai>=1.98.0
+pymupdf==1.26.3
+playwright==1.54.0
+bcrypt==4.3.0
+loguru==0.7.3
